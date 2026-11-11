@@ -526,7 +526,7 @@ module fpu_pack_round (
         exp2 = rounded[24] ? (exp_work + 12'sd1) : exp_work;
         overflow = (exp2 >= 12'sd255);
         exp_field = ((exp2 == 12'sd1) && !kept2[23]) ? 8'd0 : exp2[7:0];
-        underflow = inexact && (exp_field == 8'd0);
+        underflow = inexact && !overflow && (exp_field == 8'd0);
         case (rm)
             3'b000: to_inf = 1'b1;
             3'b001: to_inf = 1'b0;
