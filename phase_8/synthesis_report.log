@@ -1,0 +1,64 @@
+==============================================================================
+ Phase 9 synthesis report
+==============================================================================
+ Everything in this file is covered by the seal at the bottom. Any edit
+ invalidates it, and the grader then rejects the file.
+
+ Generated        2026-12-03 04:16:13 UTC
+ Flow             phase9-flow-2  (image ghcr.io/fdn1010/comparch-synth:2026.11)
+ Cell library     sky130_fd_sc_hd, typical corner (25 C, 1.80 V)
+ Clock            50 MHz (20 ns)
+ Cache setting    1 KB, 1-way (set by the flow)
+ Cache storage    data 8 x 1024, tag 8 x 22 bits, outside the design
+                  (the storage itself is not counted in area or power)
+
+ Area             897,596 um^2  (0.898 mm^2), 126,791 cells
+ Leakage power    0.295 uW
+
+ Program     Instructions    Cycles      IPC    Dynamic power
+ program_1          7,110    11,421   0.6225        24.626 mW
+ program_2          6,964    11,496   0.6058        24.024 mW
+ program_3          5,431     9,186   0.5912        24.372 mW
+ Overall           19,505    32,103   0.6076        24.340 mW
+
+ IPC = instructions / cycles. Overall IPC = total instructions / total cycles;
+ overall dynamic power = mean of the three programs.
+
+ Design fingerprint  323ddee7b98639ed517a27ee2b285a7efa2d81f8d4a49bde3590af75dabb8f5c
+ Source files (SHA-256):
+   1658e7484cdba5cfcd3613ac2f1523a9bb745f40e12f9b4bb560be66723a25f5  alu.v
+   e164d9115b4ec1d9aaa2eba0c29a5048533cccdbd23de9adc9f536cc1e350025  cache/cache.v
+   aa87f3fe8235b85bc2c218d1bc41c10305cddbdfbde0fbb91ea1785caebdebeb  cdb_arb.v
+   42862393e3bab656fc14497722efc24d052abe6783b8ca8238e55c28b98f0319  decoder.v
+   a91310529bc22c4f672dab24e72bb1fda20d4835e237fa34d238ef25f1ad805d  fpu.v
+   a94697094412ba669be74c44c64dffb054b37526e473ffe210e3007ed34758c0  hart.v
+   d97442a8854aabc03e6f5af62de964d71b37962f82a512a31a58188d9a7b9bac  imm.v
+   7cc5ac4959034791a8641b918e6df39e1f85816a0659a9509d04d82f6beb460c  rat.v
+   11844ef7a374c03462828e632b6b64cd69d26265134fc57fbd9a6818c5266d27  rf.v
+==============================================================================
+-----BEGIN SEALED RECORD-----
+eNp1Vdtu20YQ/RWBTwkiyTuzd72litoYTZPUcVKkL8TsTSIiiwZJ2RAC/3uHtIO4cSIIoriXs2fO
+nJn9WlGXqT5eYbVy3mqvl076eRUp7nLdD21H21ytvlaJBhqf+TB0Te559by6bdKwq1YgUN3Nq4G2
+v1iAeMfzMe/3PAxorAd+bQ+lmXaME/W+CR11p2pV9V9OIEVdUt3HepfqehhqgXpdw40TS15X8eZ9
+G7/U17lr2lQfGBXFvNpRN9TX1NFVP8L+9ubd+s/6w/m/m/FQZrN+uX69+TYwrzafzteX9ft3b87X
+n6sV73/78a/6n5efP0yz7y82v28u16/rzdtp8mLzYXNZv3z16qJaKfBKCjUGlXLfbA91aQ7b3F13
+zWHgCCTKlHK2wTsjfU4aLKHNGQM6TTYXwuSguKRI+ZCy1F5QsTpRCK7oyAGWZp+nKGh/XN4wJhjt
+slVOxRRIxxKTNCApYgGNknwIVumiRAYsPqgQtBEhG2N5EnXR1UNOz6bfCTKDUckD6KByhOSJCHMg
+EdGTFsppKWPk4xKHkz2l6IuWJkZgwoIzMkKmUFMXJjgiZ4ss2aHUwekQMSK4BCEqiCCk0DExWOGA
+RQnBQyawTkfKPBLymNaUY5tyN8EpdAall1kGCkabEkEpby1iLhFVEhqJA7ROBheJD3VZ64iORS9C
+gh9FvL7XjjxI4PWeOWFUhUVhqVFliyFASYQiKSd1RmkLSZVGsMKqASUndKruvfWApYy3wisFGMgY
+HzgrUanIWpYShFZBWo0mKytLyQgiSyFsTlJZ7aJgrObqaoJK3iqF5JxWRCEKmU3RVAyy2oxmgZG8
+weKQNCBJIO3AOU4UOyvQaJOO7lnZGDVF5dlIfI4HckYBS+yySYUtyGbjvYaE0Z68Fj4JlRwWw7or
+Iyaocu8zcErlYklyWAxm0CGjSAwmGDaf8QkNGg1SlagtZ9OTYVqRYzYJbcVFUfbt7Q8loT0YKAaS
+8Fa6wsf7XCQCRs+1wt4ohsMHF5DRQigspnWJBBTFGimqHlBvctc37YERr3fUZ78YRxc4TrfdFQ1T
+7W7zIbMyOdXHIfJSFGgWgAshZ0KtwKxAzj5erqdUTO2t2u5it2zas5IOIECcxfaKG0ncLfrTYdit
+RoAlAG/Y08Dl008tYZ/pC2+vb7n9LNkWqCTXTF4IO69aJkr7/dTeTnGqZY5WSPb46UBXTRx3iSV3
+TqlYC+/YovxRTOnQD90xDhzl2C05WZoHr+O43AirrTagubEIrgbW+rprt9863sP/Gh4fC6AQnh5r
+ULOP1cj1/ydaADGODbk70P7b+rFSLfc1850LomaPcGEpJ4xXT/TwTnL7g3s9+tuGhWNLPAAK5GvG
+G24z9nsQNf5A3JunxPmL3rIs0wd/pG+4dH5Cn7uJQy8e0Rfa8nWHKFhMLukn9KVhibz6FX2+KZVx
+7lEKavmYPdfeT8hLCxyyhCeqax78CW3jJRNU32lzHbHulruedgz2VHXDBwswv6LN/RI9dxw7Xl7d
+8TA0V3zN85XmFdusH2g48ls1+n+fh8yOH9p2P7mrYUs3+5av7Oo8UnfsZ5/uB2YPRTkDtRSzZynf
+5P3z2bN+rBpu+7DQ1i+2oJOzgvQiNd1wes7I7XU+dC2lsULN32rBZlxscwCVlQiWF5za/jSy+Tw+
+Z2JpGX3bDLN+RzDjTk8yBo/z2UVmEfo8n/3x9uPs7Nh3Z6E5nMUXL2Ygl3Ipnld3d/8Bl/GOXg==
+SEAL 1bcb31ff93ac8833a2d5ff982a6aa35af442c117feb892de023c0007777ea61b
+-----END SEALED RECORD-----
